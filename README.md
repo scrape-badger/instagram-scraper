@@ -602,8 +602,9 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 ## Related scrapers
 
+- [TikTok Scraper API](https://github.com/scrape-badger/tiktok-scraper): Profiles, videos, comments, hashtags, sounds, search and TikTok Shop
 - [Twitter Scraper API](https://github.com/scrape-badger/twitter-scraper-api): Tweets, advanced search, profiles, followers, lists, communities and trends
-- [Reddit Scraper API](https://github.com/scrape-badger/reddit-scraper): Posts, comment threads, subreddits, users and search
+- [Facebook Scraper API](https://github.com/scrape-badger/facebook-scraper): Marketplace listings, Pages, posts, comments, groups and the Ad Library
 - [YouTube Scraper API](https://github.com/scrape-badger/youtube-scraper-api): Videos, Shorts, channels, comments, transcripts, search and trending
 
 ## Learn more
