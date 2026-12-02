@@ -203,7 +203,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/user-posts.mjs) · [cURL](examples/curl/user-posts.sh) · [Output sample](output-samples/user-posts.json) (113 KB)
+[Node.js](examples/nodejs/user-posts.mjs) · [cURL](examples/curl/user-posts.sh) · [Output sample](output-samples/user-posts.json) (115 KB)
 
 ### Get a user's reels
 
@@ -302,7 +302,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/comments.mjs) · [cURL](examples/curl/comments.sh) · [Output sample](output-samples/comments.json) (44 KB)
+[Node.js](examples/nodejs/comments.mjs) · [cURL](examples/curl/comments.sh) · [Output sample](output-samples/comments.json) (42 KB)
 
 ### Get related profiles
 
@@ -432,18 +432,18 @@ A real response from `GET /v1/instagram/users/{username}`, trimmed to the first 
   "username": "nasa",
   "full_name": "NASA",
   "is_private": false,
-  "profile_pic_url": "https://scontent-lim1-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_e0_s150x150_tt6&_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc…",
-  "profile_pic_url_hd": "https://scontent-lim1-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_s640x640_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lim1-1.cd…",
+  "profile_pic_url": "https://instagram.fgdl5-2.fna.fbcdn.net/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_e0_s150x150_tt6&_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_…",
+  "profile_pic_url_hd": "https://instagram.fgdl5-2.fna.fbcdn.net/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_s640x640_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fgdl5-2.f…",
   "is_verified": true,
   "media_count": 5036,
-  "follower_count": 104246670,
+  "follower_count": 104246485,
   "following_count": 91,
   "biography": "Making the seemingly impossible, possible. ✨",
   "bio_links": [
     {
       "link_id": "17920263086752176",
       "url": "https://www.nasa.gov",
-      "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fwww.nasa.gov%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacI7-X22t-NFCmnN1lufQ…",
+      "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fwww.nasa.gov%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeAGmCzJlPTQaD-eUiPTy…",
       "link_type": "external",
       "title": "NASA.gov Homepage",
       "is_pinned": false,
